@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog a tipy – Tuguldur Batbayar | Realitní blog</title>
+  <meta name="description" content="Články o realitách, investicích, prodeji a koupi nemovitostí. Tipy a rady od analytického realitního makléře Tuguldura Batbayara.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Blog – Tuguldur Batbayar">
+  <meta property="og:description" content="Tipy, rady a poznatky z realitního trhu.">
+  <meta property="og:url" content="https://tuguldur-batbayar.cz/blog.html">
+  <meta property="og:image" content="https://tuguldur-batbayar.cz/images/og-image.jpg">
+  <meta property="og:locale" content="cs_CZ">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>TB</text></svg>">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Přeskočit na obsah</a>
+
+  <header class="header" role="banner">
+    <div class="header__inner">
+      <a href="index.html" class="logo" aria-label="Tuguldur Batbayar – Domů">Tuguldur Batbayar<span>Realitní makléř</span></a>
+      <nav class="nav" role="navigation" aria-label="Hlavní navigace">
+        <ul class="nav__list">
+          <li><a href="about.html" class="nav__link">O mně</a></li>
+          <li><a href="reference.html" class="nav__link">Reference</a></li>
+          <li><a href="services.html" class="nav__link">Služby</a></li>
+          <li><a href="nemovitosti.html" class="nav__link">Nemovitosti</a></li>
+          <li><a href="blog.html" class="nav__link">Blog</a></li>
+          <li><a href="contact.html" class="nav__link">Kontakt</a></li>
+        </ul>
+        <a href="estimate.html" class="btn btn--primary nav__cta">Odhad zdarma<svg class="nav__cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </nav>
+      <button class="hamburger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="hamburger__line"></span><span class="hamburger__line"></span><span class="hamburger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" role="navigation" aria-label="Mobilní navigace">
+    <ul class="mobile-nav__list">
+      <li><a href="about.html" class="mobile-nav__link">O mně</a></li>
+      <li><a href="reference.html" class="mobile-nav__link">Reference</a></li>
+      <li><a href="services.html" class="mobile-nav__link">Služby</a></li>
+      <li><a href="nemovitosti.html" class="mobile-nav__link">Nemovitosti</a></li>
+      <li><a href="blog.html" class="mobile-nav__link">Blog</a></li>
+      <li><a href="contact.html" class="mobile-nav__link">Kontakt</a></li>
+    </ul>
+    <a href="estimate.html" class="btn btn--primary btn--large mobile-nav__cta">Odhad zdarma</a>
+  </nav>
+
+  <main id="main">
+
+    <section class="page-header" aria-labelledby="page-heading">
+      <div class="container">
+        <div class="page-header__inner reveal reveal--up">
+          <h1 id="page-heading">Blog</h1>
+          <p class="text-lead">Poznatky z realitního trhu, investiční tipy a praktické rady.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      Blog listing
+      Future: Articles loaded from CMS API
+      Each article can become blog/article-slug.html
+    -->
+    <section class="section section--after-header" aria-label="Seznam článků">
+      <div class="container">
+        <div class="grid grid--3 stagger-children" id="blog-grid">
+
+          <article class="blog-card reveal reveal--up">
+            <a href="#" aria-label="Číst článek: Jak správně ocenit nemovitost v roce 2026">
+              <div class="blog-card__image">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=80" alt="Ocenění nemovitosti – ilustrační foto" loading="lazy" width="600" height="375">
+              </div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="badge badge--category">Ocenění</span>
+                  <time class="text-small" datetime="2026-03-15">15. 3. 2026</time>
+                </div>
+                <h3 class="blog-card__title">Jak správně ocenit nemovitost v roce 2026</h3>
+                <p class="blog-card__excerpt">Online kalkulačky vám dají orientační číslo. Ale jak zjistit reálnou tržní hodnotu? Vysvětluji, na co se dívat a jaké faktory rozhodují.</p>
+                <span class="blog-card__read">Číst dále →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal reveal--up">
+            <a href="#" aria-label="Číst článek: 5 chyb při vyjednávání ceny nemovitosti">
+              <div class="blog-card__image">
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=80" alt="Vyjednávání ceny – ilustrační foto" loading="lazy" width="600" height="375">
+              </div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="badge badge--category">Vyjednávání</span>
+                  <time class="text-small" datetime="2026-03-01">1. 3. 2026</time>
+                </div>
+                <h3 class="blog-card__title">5 chyb při vyjednávání ceny nemovitosti</h3>
+                <p class="blog-card__excerpt">Vyjednávání je umění i věda. Přináším pět nejčastějších chyb, kterých se kupující i prodávající dopouštějí – a jak se jim vyhnout.</p>
+                <span class="blog-card__read">Číst dále →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal reveal--up">
+            <a href="#" aria-label="Číst článek: Investice do bytů: kde jsou nejvyšší výnosy?">
+              <div class="blog-card__image">
+                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Investice do nemovitostí – ilustrační foto" loading="lazy" width="600" height="375">
+              </div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="badge badge--category">Investice</span>
+                  <time class="text-small" datetime="2026-02-18">18. 2. 2026</time>
+                </div>
+                <h3 class="blog-card__title">Investice do bytů: kde jsou nejvyšší výnosy?</h3>
+                <p class="blog-card__excerpt">Porovnávám výnosy z pronájmu v různých krajích ČR. Data za rok 2025 a co od investic očekávat v roce 2026.</p>
+                <span class="blog-card__read">Číst dále →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal reveal--up">
+            <a href="#" aria-label="Číst článek: Prodej a koupě zároveň: jak to zvládnout">
+              <div class="blog-card__image">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Prodej a koupě nemovitosti – ilustrační foto" loading="lazy" width="600" height="375">
+              </div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="badge badge--category">Průvodce</span>
+                  <time class="text-small" datetime="2026-02-05">5. 2. 2026</time>
+                </div>
+                <h3 class="blog-card__title">Prodej a koupě zároveň: jak to zvládnout</h3>
+                <p class="blog-card__excerpt">Prodáváte starý byt a kupujete nový? Načasování obou transakcí je klíčové. Přináším praktický návod krok za krokem.</p>
+                <span class="blog-card__read">Číst dále →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal reveal--up">
+            <a href="#" aria-label="Číst článek: Hypotéka 2026: co se změnilo a na co si dát pozor">
+              <div class="blog-card__image">
+                <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=600&q=80" alt="Hypotéka – ilustrační foto" loading="lazy" width="600" height="375">
+              </div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="badge badge--category">Financování</span>
+                  <time class="text-small" datetime="2026-01-22">22. 1. 2026</time>
+                </div>
+                <h3 class="blog-card__title">Hypotéka 2026: co se změnilo a na co si dát pozor</h3>
+                <p class="blog-card__excerpt">Úrokové sazby, LTV limity a nové podmínky ČNB. Přehled změn, které ovlivní vaše rozhodování o koupi nemovitosti.</p>
+                <span class="blog-card__read">Číst dále →</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="blog-card reveal reveal--up">
+            <a href="#" aria-label="Číst článek: Proč prodávat nemovitost přes makléře">
+              <div class="blog-card__image">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Realitní makléř – ilustrační foto" loading="lazy" width="600" height="375">
+              </div>
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="badge badge--category">Prodej</span>
+                  <time class="text-small" datetime="2026-01-10">10. 1. 2026</time>
+                </div>
+                <h3 class="blog-card__title">Proč prodávat nemovitost přes makléře</h3>
+                <p class="blog-card__excerpt">Prodej na vlastní pěst ušetří provizi, ale co vás to stojí? Porovnávám oba přístupy na základě reálných dat z trhu.</p>
+                <span class="blog-card__read">Číst dále →</span>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner" aria-labelledby="blog-cta-heading">
+      <div class="container reveal reveal--up">
+        <h2 id="blog-cta-heading">Máte konkrétní otázku?</h2>
+        <p>Raději si promluvíme osobně. Domluvte si nezávaznou konzultaci.</p>
+        <div class="btn-group" style="justify-content:center;">
+          <a href="contact.html" class="btn btn--white btn--large">Kontaktovat</a>
+          <a href="estimate.html" class="btn btn--outline-white btn--large">Odhad zdarma</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="logo">Tuguldur Batbayar<span>Realitní makléř</span></div>
+          <p>Analytický přístup k realitám. Pomáhám klientům prodávat, kupovat a investovat na základě dat po celé České republice.</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/tuguldur_makler/" aria-label="Instagram" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.facebook.com/tuguldur.batbayar.31/directory_personal_details?locale=cs_CZ" aria-label="Facebook" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+            <a href="https://www.linkedin.com/in/tuguldur-batbayar-906a053a5/" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+</div>
+        </div>
+        <div><h3 class="footer__heading">Menu</h3><ul class="footer__links"><li><a href="about.html">O mně</a></li><li><a href="reference.html">Reference</a></li><li><a href="services.html">Služby</a></li><li><a href="nemovitosti.html">Nemovitosti</a></li><li><a href="blog.html">Blog</a></li></ul></div>
+        <div><h3 class="footer__heading">Služby</h3><ul class="footer__links"><li><a href="services.html#prodej">Prodej nemovitosti</a></li><li><a href="services.html#koupe">Koupě nemovitosti</a></li><li><a href="estimate.html">Odhad zdarma</a></li><li><a href="services.html#investice">Investiční poradenství</a></li><li><a href="services.html#vyjednavani">Vyjednávání ceny</a></li></ul></div>
+        <div><h3 class="footer__heading">Kontakt</h3><p class="footer__contact-item"><a href="tel:+420776559775">776 559 775</a></p><p class="footer__contact-item"><a href="mailto:tuguldur.batbayar@re-max.cz">tuguldur.batbayar@re-max.cz</a></p><p class="footer__contact-item"><a href="contact.html">Napište mi</a></p><p class="footer__remax"><img src="images/remax_logo_bile.png" alt="RE/MAX" class="footer__remax-logo" width="140" height="48"></p></div>
+      </div>
+      <div class="footer__bottom"><p>&copy; 2026 Tuguldur Batbayar. Všechna práva vyhrazena.</p><div class="footer__legal"><a href="#">Ochrana osobních údajů</a><a href="#">Cookies</a></div></div>
+      <p class="footer__credit">Web vytvořil <a href="https://simondrapal.cz/" target="_blank" rel="noopener noreferrer">Šimon Drápal</a></p>
+    </div>
+  </footer>
+
+
+  <div class="floating-cta"><a href="estimate.html" class="btn btn--primary">Odhad zdarma</a></div>
+  <script src="script.js" defer></script>
+</body>
+</html>
